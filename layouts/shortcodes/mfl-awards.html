@@ -1,5 +1,10 @@
 {{- $awards := site.Data.awards.awards | default slice -}}
-{{- $awards = sort $awards "date" "desc" -}}
+{{- $ordered := slice -}}
+{{- range $awards -}}
+  {{- $sortKey := printf "%s-%04d" .date (.tie_order | default 0) -}}
+  {{- $ordered = $ordered | append (merge . (dict "sort_key" $sortKey)) -}}
+{{- end -}}
+{{- $awards = sort $ordered "sort_key" "desc" -}}
 
 <div class="mfl-awards-page">
   {{- if $awards -}}
@@ -23,11 +28,11 @@
             {{- end -}}
           {{- end -}}
           <div class="mfl-award-details">
-            {{- with $dateLabel -}}<p class="mfl-award-date">{{ . }}</p>{{- end -}}
-            <h3>{{ .title }}</h3>
+            <h3><strong>{{ .title }}</strong>{{ with .event }}<span class="mfl-award-event"> in {{ . }}</span>{{ end }}</h3>
             {{- with .recipient -}}<p>{{ . }}</p>{{- end -}}
             {{- with .organization -}}<p>{{ . }}</p>{{- end -}}
             {{- with .description -}}<div class="mfl-award-description">{{ . | markdownify }}</div>{{- end -}}
+            {{- with $dateLabel -}}<p class="mfl-award-date">{{ . }}</p>{{- end -}}
           </div>
         </article>
       {{- end -}}

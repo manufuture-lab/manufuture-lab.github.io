@@ -5346,26 +5346,28 @@ section#home-news > div,
 .mfl-awards-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 1.5rem;
+  gap: 2rem;
 }
 
 .mfl-award-card {
+  min-width: 0;
   overflow: hidden;
   border: 1px solid #e2e8f0;
-  border-radius: 0.9rem;
+  border-radius: 0.6rem;
   background: #fff;
 }
 
 .mfl-award-image-link {
   display: block;
-  padding: 1rem;
-  background: #f8fafc;
+  padding: 1rem 1rem 0;
+  background: #fff;
 }
 
 .mfl-award-image-link img {
   display: block;
   width: 100%;
-  height: 22rem;
+  height: auto;
+  aspect-ratio: 2480 / 3508;
   object-fit: contain;
   margin: 0;
 }
@@ -5376,13 +5378,24 @@ section#home-news > div,
 }
 
 .mfl-award-details {
-  padding: 1.25rem;
+  padding: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
 }
 
 .mfl-award-details h3 {
-  margin: 0.35rem 0 0.75rem;
-  font-size: 1.15rem;
-  line-height: 1.45;
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.mfl-award-details h3 strong {
+  font-weight: 700;
+}
+
+.mfl-award-event {
+  font-weight: 400;
 }
 
 .mfl-award-details p {
@@ -5396,6 +5409,7 @@ section#home-news > div,
 
 .mfl-award-date {
   font-size: 0.9rem;
+  margin-top: 0.75rem !important;
 }
 
 .mfl-award-description {

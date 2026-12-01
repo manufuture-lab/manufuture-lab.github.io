@@ -1,4 +1,23 @@
 # Newest awards appear first. Dates use YYYY, YYYY-MM, or YYYY-MM-DD.
-# Each record may include title, date, recipient, organization, image, and description.
+# tie_order breaks ties within the same date; larger numbers appear first.
+# Each record may include title, date, event, recipient, organization, image, and description.
 # Images are paths relative to assets/, for example media/awards/2026/certificate.jpg.
-awards: []
+awards:
+  - title: Excellence Award (Moments of Tribology)
+    date: "2026-10-29"
+    tie_order: 2
+    event: KTS, 2026
+    recipient: Sukkyung Kang, Chansu Jeon, Kyung Min Kim, and Sanha Kim
+    image: media/awards/2026/kts-moments-of-tribology-excellence-award.jpg
+    description: '"Meteor Impact"'
+  - title: Certificate of Appreciation
+    date: "2026-10-29"
+    tie_order: 1
+    event: KTS, 2026
+    recipient: Sukkyung Kang
+    image: media/awards/2026/kts-certificate-of-appreciation.jpg
+  - title: Young Scientist Award
+    date: "2026-10-28"
+    event: KTS, 2026
+    recipient: Sukkyung Kang
+    image: media/awards/2026/kts-young-scientist-award.jpg
