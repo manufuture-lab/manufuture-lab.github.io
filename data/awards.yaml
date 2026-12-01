@@ -1,0 +1,4 @@
+# Newest awards appear first. Dates use YYYY, YYYY-MM, or YYYY-MM-DD.
+# Each record may include title, date, recipient, organization, image, and description.
+# Images are paths relative to assets/, for example media/awards/2026/certificate.jpg.
+awards: []

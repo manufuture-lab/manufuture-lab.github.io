@@ -65,8 +65,8 @@ main:
     weight: 72
 
   - parent: Board
-    name: Lab Guidebook
-    url: /guidebook/
+    name: Awards
+    url: /board/awards/
     weight: 73
 
   - name: Contact

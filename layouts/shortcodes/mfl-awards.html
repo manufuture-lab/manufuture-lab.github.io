@@ -1,0 +1,38 @@
+{{- $awards := site.Data.awards.awards | default slice -}}
+{{- $awards = sort $awards "date" "desc" -}}
+
+<div class="mfl-awards-page">
+  {{- if $awards -}}
+    <div class="mfl-awards-grid">
+      {{- range $awards -}}
+        {{- $award := . -}}
+        {{- $date := .date | default "" -}}
+        {{- $dateLabel := $date -}}
+        {{- if findRE `^\d{4}-\d{2}$` $date -}}
+          {{- $dateLabel = time.Format "January 2006" (printf "%s-01" $date) -}}
+        {{- else if findRE `^\d{4}-\d{2}-\d{2}$` $date -}}
+          {{- $dateLabel = time.Format "January 2, 2006" $date -}}
+        {{- end -}}
+        <article class="mfl-award-card">
+          {{- with .image -}}
+            {{- with resources.Get . -}}
+              {{- $preview := .Fit "900x1200 webp q88" -}}
+              <a class="mfl-award-image-link" href="{{ .RelPermalink }}" aria-label="View certificate: {{ $award.title }}">
+                <img src="{{ $preview.RelPermalink }}" alt="{{ $award.title }} certificate" loading="lazy" width="{{ $preview.Width }}" height="{{ $preview.Height }}">
+              </a>
+            {{- end -}}
+          {{- end -}}
+          <div class="mfl-award-details">
+            {{- with $dateLabel -}}<p class="mfl-award-date">{{ . }}</p>{{- end -}}
+            <h3>{{ .title }}</h3>
+            {{- with .recipient -}}<p>{{ . }}</p>{{- end -}}
+            {{- with .organization -}}<p>{{ . }}</p>{{- end -}}
+            {{- with .description -}}<div class="mfl-award-description">{{ . | markdownify }}</div>{{- end -}}
+          </div>
+        </article>
+      {{- end -}}
+    </div>
+  {{- else -}}
+    <p class="mfl-awards-empty">Awards and honors will be added here.</p>
+  {{- end -}}
+</div>
