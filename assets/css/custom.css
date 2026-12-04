@@ -5423,3 +5423,10 @@ section#home-news > div,
 @media (max-width: 639px) {
   .mfl-awards-grid { grid-template-columns: minmax(0, 1fr); }
 }
+
+@media (min-width: 1024px) {
+  #nav-menu > .nav-dropdown:last-child > .nav-dropdown-list {
+    left: auto;
+    right: 0;
+  }
+}

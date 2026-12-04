@@ -74,5 +74,16 @@ main:
     weight: 80
 
   - name: Join MFL
-    url: /join/
+    identifier: join-mfl
     weight: 90
+    hasChildren: true
+
+  - parent: join-mfl
+    name: Recruitment
+    url: /join/
+    weight: 91
+
+  - parent: join-mfl
+    name: Lab Guidebook
+    url: /guidebook/
+    weight: 92

@@ -3,6 +3,11 @@
 # Each record may include title, date, event, recipient, organization, image, and description.
 # Images are paths relative to assets/, for example media/awards/2026/certificate.jpg.
 awards:
+  - title: Outstanding Paper Award
+    date: "2026-11-19"
+    event: COSEIK, 2026
+    recipient: Sukheon Kang, Sukkyung Kang, Sanha Kim, Seunghwa Ryu
+    image: media/awards/2026/coseik-outstanding-paper-award.jpg
   - title: Excellence Award (Moments of Tribology)
     date: "2026-10-29"
     tie_order: 2
