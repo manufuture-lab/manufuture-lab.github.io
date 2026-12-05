@@ -3,6 +3,11 @@
 # Each record may include title, date, event, recipient, organization, image, and description.
 # Images are paths relative to assets/, for example media/awards/2026/certificate.jpg.
 awards:
+  - title: 기계연구원장상
+    date: "2026-12-04"
+    recipient: Sukkyung Kang
+    organization: 한국기계연구원 (KIMM)
+    image: media/awards/2026/kimm-award.jpg
   - title: Outstanding Paper Award
     date: "2026-11-19"
     event: COSEIK, 2026

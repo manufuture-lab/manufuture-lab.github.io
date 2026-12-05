@@ -30,7 +30,7 @@
           <div class="mfl-award-details">
             <h3><strong>{{ .title }}</strong>{{ with .event }}<span class="mfl-award-event"> in {{ . }}</span>{{ end }}</h3>
             {{- with .recipient -}}<p>{{ . }}</p>{{- end -}}
-            {{- with .organization -}}<p>{{ . }}</p>{{- end -}}
+            {{- with .organization -}}<p><strong>{{ . }}</strong></p>{{- end -}}
             {{- with .description -}}<div class="mfl-award-description">{{ . | markdownify }}</div>{{- end -}}
             {{- with $dateLabel -}}<p class="mfl-award-date">{{ . }}</p>{{- end -}}
           </div>
