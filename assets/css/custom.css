@@ -5430,3 +5430,27 @@ section#home-news > div,
     right: 0;
   }
 }
+
+/* News entries may omit photos or retain the full original image. */
+.mfl-news-home-item.mfl-news-home-item-text-only {
+  align-self: flex-start;
+}
+
+.mfl-news-row.mfl-news-row-text-only {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.mfl-news-image-wrap.mfl-news-image-natural,
+.mfl-news-home-image-wrap.mfl-news-image-natural {
+  aspect-ratio: auto;
+}
+
+.mfl-news-image-natural > img {
+  height: auto !important;
+}
+
+.mfl-news-home-description a {
+  color: #0353a4 !important;
+  text-decoration: underline !important;
+  text-underline-offset: 0.15em;
+}

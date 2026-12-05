@@ -39,13 +39,16 @@
               {{- end -}}
             {{- end -}}
 
-            <article class="mfl-news-home-item">
+            <article class="mfl-news-home-item{{ if not $item.image }} mfl-news-home-item-text-only{{ end }}">
 
-              <div class="mfl-news-home-image-wrap">
-                {{- if $item.image -}}
+              {{- if $item.image -}}
+              <div class="mfl-news-home-image-wrap{{ if eq $item.image_fit "natural" }} mfl-news-image-natural{{ end }}">
                   {{- $img := resources.Get $item.image -}}
                   {{- if $img -}}
                     {{- $processed := $img.Fill "640x360 Center" -}}
+                    {{- if eq $item.image_fit "natural" -}}
+                      {{- $processed = $img.Resize "1040x" -}}
+                    {{- end -}}
                     <img
                       src="{{ $processed.RelPermalink }}"
                       alt="{{ $item.title }}"
@@ -55,10 +58,8 @@
                   {{- else -}}
                     <div class="mfl-news-home-image-placeholder">News</div>
                   {{- end -}}
-                {{- else -}}
-                  <div class="mfl-news-home-image-placeholder">News</div>
-                {{- end -}}
               </div>
+              {{- end -}}
 
               <div class="mfl-news-home-body">
                 {{- with $dateLabel -}}
@@ -111,13 +112,16 @@
             {{- end -}}
           {{- end -}}
 
-          <article class="mfl-news-row">
+          <article class="mfl-news-row{{ if not $item.image }} mfl-news-row-text-only{{ end }}">
 
-            <div class="mfl-news-image-wrap">
-              {{- if $item.image -}}
+            {{- if $item.image -}}
+            <div class="mfl-news-image-wrap{{ if eq $item.image_fit "natural" }} mfl-news-image-natural{{ end }}">
                 {{- $img := resources.Get $item.image -}}
                 {{- if $img -}}
                   {{- $processed := $img.Fill "640x360 Center" -}}
+                  {{- if eq $item.image_fit "natural" -}}
+                    {{- $processed = $img.Resize "1040x" -}}
+                  {{- end -}}
                   <img
                     src="{{ $processed.RelPermalink }}"
                     alt="{{ $item.title }}"
@@ -127,10 +131,8 @@
                 {{- else -}}
                   <div class="mfl-news-image-placeholder">News</div>
                 {{- end -}}
-              {{- else -}}
-                <div class="mfl-news-image-placeholder">News</div>
-              {{- end -}}
             </div>
+            {{- end -}}
 
             <div class="mfl-news-body">
               <div class="mfl-news-topline">
