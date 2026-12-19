@@ -1,6 +1,40 @@
 members:
   - category: graduate
     order: 1
+    name: "Sukyoung Jeoung (정석영)"
+    role: "Incoming M.S. Student (Mar. 2027)"
+    bio: |
+      B.S. student in Mechanical Engineering, Hanyang University ERICA
+      jsy011227[at]gmail.com
+    photo: "media/members/Sukyoung-Jeoung.jpeg"
+    links:
+      - pack: fab
+        icon: linkedin
+        label: LinkedIn
+        url: ""
+
+      - pack: ai
+        icon: google-scholar
+        label: Google Scholar
+        url: ""
+
+      - pack: fab
+        icon: researchgate
+        label: ResearchGate
+        url: ""
+
+      - pack: fab
+        icon: orcid
+        label: ORCID
+        url: ""
+
+      - pack: ai
+        icon: cv
+        label: CV
+        url: ""
+
+  - category: graduate
+    order: 2
     name: "Hanyang Kim (김한양)"
     role: "Graduate Research Assistant (M.S. candidate)"
     bio: |
@@ -35,40 +69,6 @@ members:
 
   - category: undergraduate
     order: 1
-    name: "Suchan Kim (김수찬)"
-    role: "Undergraduate Researcher"
-    bio: |
-      B.S. student in Mechanical Engineering, Hanyang University ERICA
-      kscconan[at]hanyang.ac.kr
-    photo: "media/members/Suchan-Kim.jpeg"
-    links:
-      - pack: fab
-        icon: linkedin
-        label: LinkedIn
-        url: ""
-
-      - pack: ai
-        icon: google-scholar
-        label: Google Scholar
-        url: ""
-
-      - pack: fab
-        icon: researchgate
-        label: ResearchGate
-        url: ""
-
-      - pack: fab
-        icon: orcid
-        label: ORCID
-        url: ""
-
-      - pack: ai
-        icon: cv
-        label: CV
-        url: ""
-
-  - category: undergraduate
-    order: 2
     name: "Seongjung Heo (허성중)"
     role: "Undergraduate Researcher"
     bio: |
@@ -102,7 +102,7 @@ members:
         url: ""
 
   - category: undergraduate
-    order: 3
+    order: 2
     name: "ChanHyeong Lee (이찬형)"
     role: "Undergraduate Researcher"
     bio: |
@@ -137,42 +137,7 @@ members:
         url: ""
 
   - category: undergraduate
-    order: 4
-    name: "Ziyang Sun (손자양)"
-    role: "Undergraduate Researcher"
-    bio: |
-      Incoming M.S. Student (Sep. 2027)
-      B.S. student in Mechanical Engineering, Hanyang University ERICA
-      sunziyang013[at]gmail.com
-    photo: "media/members/Ziyang-Sun.jpg"
-    links:
-      - pack: fab
-        icon: linkedin
-        label: LinkedIn
-        url: ""
-
-      - pack: ai
-        icon: google-scholar
-        label: Google Scholar
-        url: ""
-
-      - pack: fab
-        icon: researchgate
-        label: ResearchGate
-        url: ""
-
-      - pack: fab
-        icon: orcid
-        label: ORCID
-        url: ""
-
-      - pack: ai
-        icon: cv
-        label: CV
-        url: ""
-
-  - category: undergraduate
-    order: 5
+    order: 3
     name: "Seungki Min (민승기)"
     role: "Undergraduate Researcher"
     bio: |
@@ -207,42 +172,7 @@ members:
         url: ""
 
   - category: undergraduate
-    order: 6
-    name: "Sukyoung Jeoung (정석영)"
-    role: "Undergraduate Researcher"
-    bio: |
-      Incoming M.S. Student (Mar. 2027)
-      B.S. student in Mechanical Engineering, Hanyang University ERICA
-      jsy011227[at]gmail.com
-    photo: "media/members/Sukyoung-Jeoung.jpeg"
-    links:
-      - pack: fab
-        icon: linkedin
-        label: LinkedIn
-        url: ""
-
-      - pack: ai
-        icon: google-scholar
-        label: Google Scholar
-        url: ""
-
-      - pack: fab
-        icon: researchgate
-        label: ResearchGate
-        url: ""
-
-      - pack: fab
-        icon: orcid
-        label: ORCID
-        url: ""
-
-      - pack: ai
-        icon: cv
-        label: CV
-        url: ""
-
-  - category: undergraduate
-    order: 7
+    order: 4
     name: "Junghyun Lee (이정현)"
     role: "Undergraduate Researcher"
     bio: |
@@ -277,7 +207,7 @@ members:
         url: ""
 
   - category: undergraduate
-    order: 8
+    order: 5
     name: "Il Gyu Yoon (윤일규)"
     role: "Undergraduate Researcher"
     bio: |
