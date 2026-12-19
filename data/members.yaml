@@ -33,40 +33,6 @@ members:
         label: CV
         url: ""
 
-  - category: graduate
-    order: 2
-    name: "Hanyang Kim (김한양)"
-    role: "Graduate Research Assistant (M.S. candidate)"
-    bio: |
-      B.S. in Mechanical Engineering, Hanyang University ERICA (2026)
-      example [at] hanyang.ac.kr
-    photo: "media/members/Hanyang-Kim.png"
-    links:
-      - pack: fab
-        icon: linkedin
-        label: LinkedIn
-        url: "#"
-
-      - pack: ai
-        icon: google-scholar
-        label: Google Scholar
-        url: "#"
-
-      - pack: fab
-        icon: researchgate
-        label: ResearchGate
-        url: "#"
-
-      - pack: fab
-        icon: orcid
-        label: ORCID
-        url: "#"
-
-      - pack: ai
-        icon: cv
-        label: CV
-        url: "#"
-
   - category: undergraduate
     order: 1
     name: "Seongjung Heo (허성중)"
