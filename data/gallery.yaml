@@ -1,4 +1,17 @@
 albums:
+  - slug: "2026-12-year-end-party"
+    title: "2026 연구실 송년회"
+    date: "2026-12"
+    cover: "media/gallery/2026/2026-12-year-end-party/01-img-3147.jpg"
+    category: ""
+    photos:
+      - image: "media/gallery/2026/2026-12-year-end-party/01-img-3147.jpg"
+        caption: "연구실 송년회를 맞아 구성원들과 박사과정 진학에 대한 긍정적인 의견들을 나누었습니다 (다소 의역)."
+      - image: "media/gallery/2026/2026-12-year-end-party/02-img-2900.jpg"
+        caption: "연구실 송년회를 맞아 구성원들과 박사과정 진학에 대한 긍정적인 의견들을 나누었습니다 (다소 의역)."
+      - image: "media/gallery/2026/2026-12-year-end-party/03-img-2899.jpg"
+        caption: "연구실 송년회를 맞아 구성원들과 박사과정 진학에 대한 긍정적인 의견들을 나누었습니다 (다소 의역)."
+
   - slug: "2026-11-kcs"
     title: "2026 KCS 초청강연"
     date: "2026-11"
