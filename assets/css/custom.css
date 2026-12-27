@@ -1621,6 +1621,14 @@ section#journal-publications h2,
   min-width: 0;
 }
 
+.mfl-journal-body:only-child {
+  grid-column: 1 / -1;
+}
+
+.mfl-journal-title:only-child {
+  margin-bottom: 0 !important;
+}
+
 .mfl-journal-title {
   font-size: 1.18rem;
   line-height: 1.45;
