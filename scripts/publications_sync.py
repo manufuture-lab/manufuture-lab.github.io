@@ -360,7 +360,8 @@ def validate(sheets, baseline, repo, today, allow_missing=False):
 
 def export_journals(rows):
     data = {"submitted": [], "published": []}
-    for row in sorted(rows, key=lambda r: int(r["legacy_order"])):
+    status_order = {"투고": 0, "심사 중": 1, "수정 중": 2}
+    for row in sorted(rows, key=lambda r: (status_order.get(r["progress_status"], 3), int(r["legacy_order"]))):
         if row["progress_status"] not in {"게재 승인", "출판"}:
             data["submitted"].append(row["title"] + ", " + row["details"])
             continue

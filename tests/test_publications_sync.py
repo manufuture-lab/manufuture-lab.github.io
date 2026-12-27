@@ -144,6 +144,21 @@ class SyncTests(unittest.TestCase):
         with self.assertRaisesRegex(sync.ValidationError, "duplicate translated"):
             self.run_sync()
 
+    def test_journal_pipeline_groups_status_before_legacy_order(self):
+        rows = [
+            {"title": title, "progress_status": status, "details": details, "legacy_order": order}
+            for title, status, details, order in [
+                ("Revision", "수정 중", "in revision.", "1"),
+                ("Review B", "심사 중", "under review.", "10"),
+                ("Submission", "투고", "submitted.", "3"),
+                ("Review A", "심사 중", "under review.", "2"),
+            ]
+        ]
+        self.assertEqual(sync.export_journals(rows)["submitted"], [
+            "Submission, submitted.", "Review A, under review.",
+            "Review B, under review.", "Revision, in revision.",
+        ])
+
     def test_journal_rich_markdown_and_numbers_preserved(self):
         row = self.payload["sheets"]["journals"][4]
         row["note_md"] = "A new [note](https://example.org/)."
