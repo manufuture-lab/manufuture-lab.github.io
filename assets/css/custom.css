@@ -5491,14 +5491,26 @@ section#home-news > div,
   text-wrap: pretty;
 }
 #home-lab-tour .mfl-tour-copy strong {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.55rem;
+  display: grid;
+  gap: 0.3rem;
   color: var(--mfl-nav-accent, #1D2475);
-  font-size: clamp(1.35rem, 2.2vw, 1.95rem);
   font-weight: 800;
-  letter-spacing: -0.03em;
-  line-height: 1.25;
+  letter-spacing: -0.035em;
+  line-height: 1.12;
+}
+#home-lab-tour .mfl-tour-copy strong span:first-child {
+  font-size: clamp(1.28rem, 2.35vw, 2.05rem);
+}
+#home-lab-tour .mfl-tour-copy strong span:last-child {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: clamp(1.75rem, 3vw, 2.6rem);
+}
+#home-lab-tour .mfl-tour-copy strong svg {
+  width: 0.8em;
+  height: 0.8em;
+  flex: none;
 }
 #home-lab-tour .mfl-tour-link:is(:hover, :focus-visible) strong {
   text-decoration: underline;
@@ -5512,5 +5524,13 @@ section#home-news > div,
   #home-lab-tour .mfl-tour-copy {
     font-size: 1rem;
     gap: 0.55rem;
+  }
+}
+@media (max-width: 767px) {
+  #home-lab-tour .mfl-tour-copy strong span:first-child {
+    font-size: clamp(1rem, 5.2vw, 1.7rem);
+  }
+  #home-lab-tour .mfl-tour-copy strong span:last-child {
+    font-size: clamp(1.42rem, 7vw, 2.2rem);
   }
 }
