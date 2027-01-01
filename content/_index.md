@@ -70,6 +70,20 @@ sections:
       container: false
 
   - block: markdown
+    id: home-lab-tour
+    content:
+      title: ""
+      text: |
+        {{< mfl-lab-tour >}}
+
+    design:
+      spacing:
+        padding: ["2rem", 0, "2rem", 0]
+      css_class: "mfl-home-news-section"
+      css_style: "max-width: 100% !important; width: 100% !important;"
+      container: false
+
+  - block: markdown
     id: home-news
     content:
       title: ""
