@@ -69,6 +69,11 @@ main:
     url: /board/awards/
     weight: 73
 
+  - parent: Board
+    name: Lab Tour
+    url: /board/lab-tour/
+    weight: 74
+
   - name: Contact
     url: /contact/
     weight: 80
